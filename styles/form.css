@@ -1,0 +1,115 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: #f3f4f6;
+    color: #111827;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 480px;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    font-size: 24px;
+    color: #ea580c;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 24px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #374151;
+}
+
+input, select {
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 2px solid #d1d5db;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, select:focus {
+    border-color: #ea580c;
+}
+
+/* Visual Feedback States */
+input.invalid, select.invalid {
+    border-color: #dc2626;
+    background-color: #fef2f2;
+}
+
+input.valid, select.valid {
+    border-color: #16a34a;
+    background-color: #f0fdf4;
+}
+
+.error-message {
+    font-size: 13px;
+    color: #dc2626;
+    margin-top: 5px;
+    min-height: 18px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #ea580c;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #c2410c;
+}
+
+.success-banner {
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #dcfce7;
+    color: #15803d;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    display: none;
+}
+
+.success-banner.visible {
+    display: block;
+}
